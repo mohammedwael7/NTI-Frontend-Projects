@@ -8,10 +8,10 @@ Each project is listed below with a direct link to its live demo.
 
 | # | Project | Live Demo |
 |---|---------|-----------|
-| 01 | Task 01 – Omelette Recipe | [View Project](VERCEL_LINK) |
-| 02 | Task 02 – Omni Store | [View Project](VERCEL_LINK) |
-| 03 | Task 03 – Fitness Club | [View Project](VERCEL_LINK) |
-| 04 | Task 04 – Family Bakery | [View Project](VERCEL_LINK) |
+| 01 | Task 01 – Omelette Recipe | [View Project](https://simple-omelette-recipe-rho.vercel.app/) |
+| 02 | Task 02 – Omni Store | [View Project](https://omnistore-three.vercel.app/) |
+| 03 | Task 03 – Fitness Club | [View Project](https://fitness-club-phi-amber.vercel.app/) |
+| 04 | Task 04 – Family Bakery | [View Project](https://family-bakery-ten.vercel.app/) |
 
 ---
 
