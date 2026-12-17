@@ -1,0 +1,273 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* 
+    ================
+    header-section
+    ================
+*/
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.2)), url(../img/drew-coffman-1872.jpg);
+    background-position: center;
+    background-size: cover;
+    color: #f0dea8;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    align-items: center;
+}
+
+nav img {
+    margin: 10px;
+    width: 200px;
+}
+
+nav ul {
+    width: 35%;
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #f0dea8;
+    font-size: 1.5rem;
+}
+
+.header-content {
+    height: 85%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 50px;
+    color: #f0dea8c1;
+}
+
+.header-content p {
+    font-size: 1.2rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}
+
+.header-content h1 {
+    font-size: 2.8rem;
+    font-style: italic;
+}
+
+.header-content div button {
+    background: transparent;
+    color: #ffffffd7;
+    font-size: 1.2rem;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* 
+    ================
+    about-section (main)
+    ================
+*/
+main {
+    color: #585c5f;
+    width: 95%;
+    margin: auto;
+    font-style: italic;
+}
+
+main article {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+main article figure img {
+    width: 100%;
+    height: 500px;
+}
+
+main article div {
+    width: 40%;
+    line-height: 25px;
+}
+
+main article div h2 {
+    font-size: 1.8rem;
+}
+
+main article div p {
+    margin: 20px 0;
+}
+
+main article div ul {
+    list-style-type: none;
+}
+
+/* 
+    ================
+    menu-section 
+    ================
+*/
+.menu-section {
+    background-color: #352f2f;
+    text-align: center;
+    color: #f0dea8;
+}
+
+.menu-first-head h2 {
+    padding-top: 50px;
+    color: #fff;
+    font-size: 2rem;
+}
+
+.menu-first-head p {
+    color: #fff;
+    margin: 20px 0 50px;
+}
+
+.menu-section h3 {
+    color: #f00;
+}
+
+.menu-section section {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.card-with-background {
+    width: 25%;
+    background-color: #000;
+    padding: 40px;
+    border-radius: 20px;
+    margin: auto;
+    line-height: 25px;
+    color: #fff;
+}
+
+.card-with-background img {
+    width: 80%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.card-with-background h2 {
+    font-size: 2rem;
+}
+
+.card-with-background p {
+    font-size: 1.3rem;
+    margin: auto;
+    margin: 20px 0;
+}
+
+.card-with-background ins {
+    text-decoration: none;
+    font-size: 1.7rem;
+}
+
+.menu-head {
+    margin: 100px;
+}
+
+.menu-head h4 {
+    font-size: 1.2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+}
+
+.menu-head h2 {
+    font-size: 2rem;
+}
+
+section li {
+    list-style-type: none;
+    font-size: 1.5rem;
+}
+
+.card {
+    width: 30%;
+    line-height: 35px;
+    margin: 10px;
+}
+
+.card img {
+    width: 90%;
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 1.1rem;
+}
+
+/* 
+    ================
+    contact-section 
+    ================
+*/
+.contact-section {
+    height: 600px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.contact-section h2 {
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+
+.contact-section p {
+    font-size: 1.3rem;
+    width: 80%;
+    margin-bottom: 30px;
+}
+
+.contact-section h5 {
+    font-size: 1.5rem;
+    padding-bottom: 30px;
+}
+
+.contact-section ul li {
+    font-size: 1.2rem;
+}
+
+/* 
+    ================
+    footer-section 
+    ================
+*/
+footer{
+    height: 400px;
+    background-color: #1e1a11;
+    color: #f5deb4;
+    display: flex;
+    justify-content: space-around;
+align-items: center;
+line-height: 35px;
+font-size: 1.1rem;
+}
+footer div{
+    width: 20%;
+}
+footer h2{
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+footer p{
+    margin-bottom: 20px;
+}
+footer ul{
+    list-style-type: none;
+}
+
