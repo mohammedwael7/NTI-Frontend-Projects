@@ -1,0 +1,384 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/*
+    ===============
+     header_section
+    ===============
+*/
+header {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgb(200, 200, 200, 0.3)), url('../images/cut\ \(2\).jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav figure img {
+    width: 150px;
+    margin: 25px;
+}
+
+header nav div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header nav div ul {
+    list-style-type: none;
+    display: flex;
+    font-size: 1.2rem;
+    gap: 20px;
+}
+
+header nav div ul li a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+header nav div button {
+    font-size: 1.2rem;
+    padding: 5px;
+    border-radius: 10px;
+    margin: 20px;
+    height: fit-content;
+}
+
+.header_content {
+    height: 80%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    gap: 20px;
+}
+
+.header_content h1 {
+    font-size: 4rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header_content p {
+    font-size: 1.5rem;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+    line-height: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header_content div button {
+    padding: 20px;
+    font-size: 1.3rem;
+    border-radius: 5px;
+    margin: 10px;
+    border: none;
+}
+
+.header_content div button:first-child {
+    background-color: #dc3546;
+    color: white;
+}
+
+.header_content div button:last-child {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+/*
+    ===============
+     icons_section
+    ===============
+*/
+.icons_section {
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 50px 25px;
+    align-items: center;
+    line-height: 20px;
+}
+
+.icons_section div {
+    width: 250px;
+}
+
+.large_icon {
+    color: white;
+    background-color: #dc3546;
+    padding: 25px;
+    border-radius: 100%;
+    font-size: 2rem;
+}
+
+.icons_section div h5 {
+    margin: 10px;
+    font-size: 1.3rem;
+}
+
+/*
+    ===============
+     about_section
+    ===============
+*/
+.about_section {
+    height: 800px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #f8f9fb;
+}
+
+.about_section figure {
+    width: 40%;
+}
+
+.about_section figure img {
+    width: 100%;
+}
+
+.aside-content {
+    width: 40%;
+}
+
+.aside-content div:nth-child(1) {
+    margin-bottom: 10%;
+}
+
+.aside-content div:nth-child(1) h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.aside-content div:nth-child(1) p {
+    width: 75%;
+    line-height: 30px;
+}
+
+.aside-content div:nth-child(2) ul {
+    list-style-type: none;
+    font-size: 20px;
+}
+
+.aside-content div:nth-child(2) ul li {
+    padding-bottom: 50px;
+}
+
+.aside-content div:nth-child(2) ul li i {
+    margin-right: 10px;
+}
+
+.medium_icon {
+    color: white;
+    background-color: #dc3546;
+    padding: 15px;
+    border-radius: 100%;
+    font-size: 1.2rem;
+}
+
+/*
+    ===============
+     result_section
+    ===============
+*/
+.result_section {
+    height: 800px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.result_section figure {
+    width: 40%;
+}
+
+.result_section figure img {
+    width: 100%;
+}
+
+.small_icon {
+    color: #dc3546;
+    font-size: 1rem;
+}
+
+/*
+    ===============
+     bestPart_section
+    ===============
+*/
+.bestPart_section {
+    height: 350px;
+    color: #fff;
+    background-color: #dc3546;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.bestPart_section h2 {
+    font-size: 2.2rem;
+}
+
+.bestPart_section p {
+    width: 50%;
+    text-align: center;
+    line-height: 30px;
+}
+
+/*
+    ===============
+      whyUs_section
+    ===============
+*/
+.trophy_icon {
+    color: #dc3546;
+    padding: 15px;
+    font-size: 3rem;
+}
+
+.whyUs_section {
+    height: 850px;
+    background-color: #f8f9fb;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 100px;
+    line-height: 20px;
+}
+
+.whyUs_section ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.whyUs_section ul li {
+    width: 300px;
+}
+
+.whyUs_section ul li h5 {
+    margin: 10px;
+    font-size: 1.3rem;
+}
+
+.head-list {
+    line-height: 40px;
+}
+
+.head-list li h2 {
+    font-size: 2rem;
+}
+
+/*
+    ===============
+      fill-form-section
+    ===============
+*/
+.fill-form-section {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgb(200, 200, 200, 0.3)), url('../images/cut\ \(2\).jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.fill-form-section h2 {
+    color: #f8f9fb;
+    font-size: 2rem;
+}
+
+.fill-form-section p {
+    color: #f8f9fb;
+}
+
+.fill-form-section button {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #dc3546;
+    color: white;
+}
+
+/* 
+    ===============
+     date-section
+    ===============
+*/
+.date-section {
+    height: 450px;
+    background-color: #212429;
+    color: #808080;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 100px;
+    line-height: 50px;
+}
+
+.date-section div {
+    width: 20%;
+}
+
+.date-section ul {
+    list-style-type: none;
+}
+
+.date-section h3 {
+    color: #fff;
+}
+
+.date-section p {
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+
+/* 
+    ===============
+     footer-section
+    ===============
+*/
+footer {
+    height: 300px;
+    background-color: #000;
+    color: #808080;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+/* 
+    ==================
+     scroll-top-botton
+    ==================
+*/
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 10px;
+    background-color: #dc3546;
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+}

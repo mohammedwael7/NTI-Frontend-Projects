@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Header */
+header{
+    height: 100px;
+}
+header div{
+    margin-top: 50px;
+
+    float: left;
+}
+header div li{
+    float: left;
+    padding: 10px;
+}
+header div:nth-child(2)
+{
+    margin-left: 30%;
+}
+
+header div:last-of-type{
+    float: right;
+    margin-bottom: 20px;
+    margin-right: 20px;
+}
+
+li {
+    list-style-type: none;
+}
+.searchBar{
+    background-color: #f0f0f0;
+    color: #a0a4a9;
+    width: 150px;
+    border-radius:50px ;
+}
+
+.clear{
+    clear: both;
+}
+
+
+/* main */
+
+main div{
+float: left;
+}
+
+main div img {
+    width: 400px;
+    margin-right: 35px;
+}
+main div:last-child
+{
+    margin-top: 100px;
+    line-height: 35px;
+}
+h6{
+    font-weight: 200;
+    font-size: 0.7rem;
+
+}
+ .form{
+    margin-left: 3px;
+    font-weight: 200;
+   
+}
+button{
+    color: antiquewhite;
+    background:#8f5c3e;
+    padding: 5px;
+    border-radius: 10px;
+    width: 60px;
+
+}
+
+
+/* footer */
+footer{
+background: #000;
+color: #fff;
+
+height: 200px;
+
+}
+
+footer ul{
+    margin-top:30px ;
+    float: left;
+    margin: 15px 50px;
+}
+
+footer ul li:first-child{
+    font-weight: 900;
+    font-size: 1.2rem;
+}
+
