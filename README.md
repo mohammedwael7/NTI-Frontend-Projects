@@ -13,7 +13,7 @@ Each project is listed below with a direct link to its live demo.
 | 03 | Task 03 – Fitness Club | [View Project](https://fitness-club-phi-amber.vercel.app/) |
 | 04 | Task 04 – Family Bakery | [View Project](https://family-bakery-ten.vercel.app/) |
 | 05 | Task 05 – Calculator | [View Project]() |
-| 06 | Task 06 – Omni Food | [View Project]() |
+| 06 | Task 06 – Omni Food | [View Project](https://omni-food-lemon.vercel.app/) |
 
 ---
 
