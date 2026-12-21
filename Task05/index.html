@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator - CSS Grid</title>
+    <link rel="stylesheet" href="CSS/bootstrap.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <!-- 
+    ==============
+    using css grid
+    ==============
+    -->
+    <section>
+        <div class="calculator">
+            <div class="display"></div>
+            <div class="buttons">
+                <button>×</button>
+                <button>%</button>
+                <button class="clear">C</button>
+                <button>7</button>
+                <button>8</button>
+                <button>9</button>
+                <button>÷</button>
+                <button>4</button>
+                <button>5</button>
+                <button>6</button>
+                <button>-</button>
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button class="plus">+</button>
+                <button class="zero">0</button>
+                <button>.</button>
+                <button class="equal">=</button>
+                <button> &lt; </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================== -->
+
+    <!-- 
+    ====================
+    using bootstrap grid
+    ====================
+    -->
+    <section>
+        <div class="boot-container container">
+            <div class="boot-calculator">
+                <!-- Display -->
+                <div class="boot-display">
+                    0
+                </div>
+                <!-- Buttons -->
+                <div class="row g-2">
+                    <!-- First Row -->
+                    <div class="col-3">
+                        <button class="boot-key boot-clear">C</button>
+                    </div>
+                    <div class="col-3">
+                        <button class="boot-key">/</button>
+                    </div>
+                    <div class="col-3">
+                        <button class="boot-key">*</button>
+                    </div>
+                    <div class="col-3">
+                        <button class="boot-key">-</button>
+                    </div>
+                    <!-- Second Row -->
+                    <div class="col-9">
+                        <div class="row g-2">
+                            <div class="col-4">
+                                <button class="boot-key">7</button>
+                            </div>
+                            <div class="col-4">
+                                <button class="boot-key">8</button>
+                            </div>
+                            <div class="col-4">
+                                <button class="boot-key">9</button>
+                            </div>
+                            <!-- Third Row -->
+                            <div class="col-4">
+                                <button class="boot-key">4</button>
+                            </div>
+                            <div class="col-4">
+                                <button class="boot-key">5</button>
+                            </div>
+                            <div class="col-4">
+                                <button class="boot-key">6</button>
+                            </div>
+                            <!-- Fourth Row -->
+                            <div class="col-4">
+                                <button class="boot-key">1</button>
+                            </div>
+                            <div class="col-4">
+                                <button class="boot-key">2</button>
+                            </div>
+                            <div class="col-4">
+                                <button class="boot-key">3</button>
+                            </div>
+                            <!-- Fifth Row -->
+                            <div class="col-8">
+                                <button class="boot-key">0</button>
+                            </div>
+                            <div class="col-4">
+                                <button class="boot-key">.</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right Column -->
+                    <div class="col-3">
+                        <div class="d-flex flex-column gap-2 h-100">
+                            <button class="boot-key boot-plus">
+                                +
+                            </button>
+                            <button class="boot-key boot-equal">
+                                =
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
